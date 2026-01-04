@@ -1,0 +1,22 @@
+{
+  "name": "connection",
+  "version": "1.0.0",
+  "description": "connect backend with frontend",
+  "keywords": [
+    "test",
+    "connection",
+    "node",
+    "js"
+  ],
+  "license": "ISC",
+  "author": "Ankit Rajput",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}

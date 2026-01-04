@@ -1,0 +1,26 @@
+// import React from 'react';
+// import { useState } from 'react';
+// import axios from "axios"
+
+// const App = () => {
+//   // const [joke, setJoke] = useState([])
+//   const jokesdata = async()=>{
+//     try {
+//       let res=axios.get("http://localhost:3000/jokes")
+//       if(res){
+//         console.log(res)
+//       }
+//     } catch (error) {
+//       console.log("Error in Jokes ",error)
+//     }
+
+//   }
+//   return (
+//     <div>
+//       <h1>Jokes......</h1>
+// <button onClick={jokesdata}>get data</button>
+//     </div>
+//   );
+// }
+
+// export default App;
